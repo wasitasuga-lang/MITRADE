@@ -1180,26 +1180,3 @@ body.dark-theme .toast{color:var(--ink)}
 @media (min-width:1150px){
     .home__visual{width:460px}
 }
-
-
-/* MITRADE full brand artwork in the homepage hero */
-.home__visual--mitrade{
-    width:min(100%, 600px);
-    aspect-ratio:1491 / 1055;
-    margin-inline:auto;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-}
-.home__visual--mitrade .home__img--mitrade{
-    position:relative;
-    inset:auto;
-    display:block;
-    width:100%;
-    height:auto;
-    translate:none;
-    filter:none;
-}
-@media (max-width:767px){
-    .home__visual--mitrade{width:min(100%, 500px)}
-}

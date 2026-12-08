@@ -14,8 +14,10 @@
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai+Looped:wght@400;500;600&family=Mali:wght@500;600;700&display=swap" rel="stylesheet">
 
     <!--=============== PRELOAD รูปหน้าแรก ===============-->
-    <link rel="preload" as="image" href="assets/img/mitrade-hero.webp"
+    <link rel="preload" as="image" href="assets/img/opt/perfil-cutout-800.webp"
+          imagesrcset="assets/img/opt/perfil-cutout-800.webp 800w, assets/img/opt/perfil-cutout-1200.webp 1200w"
           imagesizes="(min-width: 1150px) 360px, (min-width: 900px) 32vw, 72vw" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/img/opt/solenova-logo.webp">
 
     <!--=============== ICONS (โหลดแบบไม่บล็อกหน้าเว็บ) ===============-->
     <link rel="preconnect" href="https://unpkg.com" crossorigin>
@@ -165,6 +167,7 @@
     <header class="header" id="header">
         <nav class="nav container">
             <a href="#home" class="nav__logo wordmark" aria-label="MITRADE กลับขึ้นด้านบน">
+                <img class="nav__logo-badge" src="assets/img/opt/solenova-logo.webp" alt="โลโก้ MITRADE" width="365" height="259">
                 <span class="nav__brand-name">MITRADE</span>
             </a>
 
@@ -249,12 +252,33 @@
                     </div>
                 </div>
 
-                <div class="home__visual home__visual--mitrade">
-                    <img src="assets/img/mitrade-hero.webp"
-                         width="1491" height="1055"
-                         alt="ภาพประกอบแบรนด์ MITRADE ด้านการเทรดและการวิเคราะห์ธุรกิจ"
-                         class="home__img home__img--mitrade"
-                         fetchpriority="high" decoding="async">
+                <div class="home__visual">
+                    <div class="home__frame crayon"></div>
+                    <div class="home__photo">
+                        <img src="assets/img/opt/perfil-cutout-800.webp"
+                             srcset="assets/img/opt/perfil-cutout-800.webp 800w, assets/img/opt/perfil-cutout-1200.webp 1200w"
+                             sizes="(min-width: 1150px) 360px, (min-width: 900px) 32vw, 72vw"
+                             width="800" height="1068" alt="ไพลิน เปรมวิวัฒน์" class="home__img"
+                             fetchpriority="high" decoding="async">
+                    </div>
+
+                    <div class="home__badge home__badge--1 crayon">
+                        <i class='bx bxs-trophy'></i>
+                        <div><b>SME แห่งชาติ</b><small>ปี 2566</small></div>
+                    </div>
+                    <div class="home__badge home__badge--2 crayon">
+                        <i class='bx bxs-star'></i>
+                        <div><b>6+ ปี</b><small>ประสบการณ์</small></div>
+                    </div>
+                    <div class="home__badge home__badge--3 crayon">
+                        <i class='bx bxs-shopping-bag'></i>
+                        <div><b>1000+</b><small>ออเดอร์/วัน</small></div>
+                    </div>
+
+                    <figure class="home__logo-card tape">
+                        <img loading="lazy" decoding="async" src="assets/img/opt/mochikids-logo.webp" alt="โลโก้ MITRADE" width="1254" height="1254">
+                        <figcaption>SOLENOVA SHOES</figcaption>
+                    </figure>
                 </div>
 
                 <a href="#about" class="home__scroll">
@@ -810,6 +834,7 @@
 
         <div class="footer__container container">
             <figure class="footer__logo tape tape--yellow">
+                <img src="assets/img/opt/solenova-logo.webp" alt="โลโก้ MITRADE" width="365" height="259" loading="lazy" decoding="async">
                 <figcaption>MITRADE</figcaption>
             </figure>
             <h2 class="footer__title wordmark crayon-text">MITRADE</h2>
